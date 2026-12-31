@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightgray;
+        }
+
+        .container {
+            background-color: white;
+            width: 450px;
+            margin: 60px auto;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px gray;
+        }
+
+        h1 {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 0;
+            border-radius: 5px;
+        }
+
+        .form-group {
+            display: flex;
+            align-items: center;
+            margin: 18px 0;
+        }
+
+        .form-group label {
+            width: 140px;
+            text-align: left;
+        }
+
+        input, select {
+            padding: 8px;
+            flex: 1;
+        }
+
+        .gender {
+            flex: 1;
+            text-align: left;
+        }
+
+        .gender input {
+            flex: none;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 10px 5px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .submit {
+            background-color: blue;
+            color: white;
+        }
+
+        .reset {
+            background-color: lightgray;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Student Registration</h1>
+
+        <form action="submit_form.php" method="POST">
+
+            <div class="form-group">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name"
+                placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email"
+                placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="mobile">Mobile Number:</label>
+                <input type="tel" id="mobile" name="mobile"
+                placeholder="Enter mobile number" required>
+            </div>
+
+            <div class="form-group">
+                <label>Gender:</label>
+                <div class="gender">
+                    <input type="radio" id="male" name="gender"
+                    value="male" required>
+                    <label for="male">Male</label>
+
+                    <input type="radio" id="female" name="gender"
+                    value="female">
+                    <label for="female">Female</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="Course">Course:</label>
+                <select id="Course" name="Course" required>
+                    <option value="">Select a course</option>
+                    <option value="BCA">BCA</option>
+                    <option value="Btech">Btech</option>
+                    <option value="BBA">BBA</option>
+                    <option value="MBA">MBA</option>
+                </select>
+            </div>
+
+            <center>
+                <button type="submit" class="submit">Submit</button>
+                <button type="reset" class="reset">Reset</button>
+            </center>
+
+        </form>
+
+    </div>
+
+</body>
+</html>

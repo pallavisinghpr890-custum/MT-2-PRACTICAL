@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background-color: lightgray;
+        }
+
+        .container {
+            background-color: white;
+            width: 350px;
+            margin: 50px auto;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px gray;
+        }
+
+        h1 {
+            background-color: darkblue;
+            color: white;
+            padding: 15px;
+            margin-top: 0;
+            border-radius: 5px;
+        }
+
+        input, select {
+            padding: 8px;
+            margin-top: 5px;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 10px 5px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .submit {
+            background-color: blue;
+            color: white;
+        }
+
+        .reset {
+            background-color: lightgray;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Student Registration</h1>
+
+        <form action="submit_form.php" method="POST">
+
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name"
+            placeholder="Enter your name" required>
+            <br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email"
+            placeholder="Enter your email" required>
+            <br><br>
+
+            <label for="mobile">Mobile Number:</label><br>
+            <input type="tel" id="mobile" name="mobile"
+            placeholder="Enter your mobile number" required>
+            <br><br>
+
+            <label>Gender:</label><br>
+
+            <input type="radio" id="male" name="gender"
+            value="male" required>
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender"
+            value="female">
+            <label for="female">Female</label>
+            <br><br>
+
+            <label for="Course">Course:</label><br>
+
+            <select id="Course" name="Course" required>
+                <option value="">Select a course</option>
+                <option value="BCA">BCA</option>
+                <option value="Btech">Btech</option>
+                <option value="BBA">BBA</option>
+                <option value="MBA">MBA</option>
+            </select>
+
+            <br><br>
+
+            <button type="submit" class="submit">Submit</button>
+            <button type="reset" class="reset">Reset</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
